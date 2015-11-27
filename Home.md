@@ -8,3 +8,6 @@ Seshat project aims to provide a tool to help you planning, organizing and writi
 My answer was to setup a git repository on my personal server to track changes on RTF files that actually contained the content and to store the binary object to be able to launch the application on all of my machines.
 As I'm a little bit geeky, I decided to launch this project to build a tool that would fit my needs and if it can help other writers that a real bonus.
 
+## How will it be implemented?
+For now I really don't know yet. As I'm working on the fundations of the project, I have to find a balance between security (in order to ensure that the book cannot be stolen form the author) and functionnality (if the storage is fully encrypted, how can I track changes?).
+I'm pretty sure it will be implemented as a web tool, most probably with an offline mode. It could be associated to an application but in this case it would complexify the usage of the tool for non-technical users.
